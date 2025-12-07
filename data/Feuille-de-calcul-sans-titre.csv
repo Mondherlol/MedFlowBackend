@@ -1,0 +1,306 @@
+Disease,Symptoms,Specialty,Severity,Treatment,At-risk age,Cause
+Flu,Fever; cough; fatigue; body aches,General medicine,Mild,Rest and hydration,All ages,Influenza virus
+Type 2 diabetes,Excessive thirst; fatigue; weight loss,Endocrinology,Moderate,Diet; insulin; exercise,Adults,Insulin resistance
+High blood pressure,Headache; dizziness; fatigue,Cardiology,Moderate,Antihypertensive medication,Adults,Stress; diet; heredity
+Asthma,Shortness of breath; cough; wheezing,Pulmonology,Variable,Bronchodilators; corticosteroids,Children and adults,Allergies; pollution
+Migraine,Severe headache; nausea; light sensitivity,Neurology,Moderate,Painkillers; rest; hydration,Adults,Hormonal or dietary factors
+Covid-19,Fever; dry cough; loss of smell; fatigue,Infectious diseases,Variable,Rest; antivirals; oxygen if severe,All ages,SARS-CoV-2 coronavirus
+Pneumonia,Cough; fever; chest pain; shortness of breath,Pulmonology,Severe,Antibiotics; rest; oxygen,Elderly,Bacterial or viral infection
+Arthritis,Joint pain; stiffness; swelling,Rheumatology,Variable,Anti-inflammatories; physiotherapy,Adults,Chronic inflammation
+Multiple sclerosis,Motor disorders; blurred vision; fatigue,Neurology,Severe,Immunomodulators,Young adults,Autoimmunity
+Depression,Sadness; loss of interest; sleep disorders,Psychiatry,Variable,Psychotherapy; antidepressants,Adults,Psychological and biological factors
+Rheumatoid arthritis,Joint pain; inflammation,Rheumatology,Moderate,Hormone therapy,Elderly,Autoimmunity
+Osteoarthritis,Joint pain; inflammation,Rheumatology,Variable,Rehabilitation,Elderly,Cartilage wear
+Eczema,Skin rash; itching,Dermatology,Mild,Corticosteroid creams; hydration,All ages,Allergy; stress
+Gout,Joint pain; inflammation,Rheumatology,Moderate,Colchicine; low-purine diet,Adults,Excess uric acid
+Glaucoma,Vision problems; eye fatigue,Ophthalmology,Severe,Eye drops; surgery,Elderly,High intraocular pressure
+Psoriasis,Skin rash; itching,Dermatology,Variable,Creams; phototherapy,Adults,Autoimmunity
+Stomach cancer,Loss of appetite; weight loss,Oncology,Severe,Surgery; chemotherapy,Adults,Malignant tumor
+Migraine,Headache; dizziness,Neurology,Moderate,Painkillers; rest,Adults,Stress; fatigue
+Gastroenteritis,Abdominal pain; nausea,Gastroenterology,Mild,Rehydration; diet,All ages,Viral infection
+Cataract,Vision problems; eye fatigue,Ophthalmology,Moderate,Surgery,Elderly,Lens aging
+Angina pectoris,Chest pain; palpitations,Cardiology,Severe,Anti-anginal drugs,Adults,Atherosclerosis
+Stomach ulcer,Abdominal pain; nausea,Gastroenterology,Moderate,Antacids; antibiotics,Adults,H. pylori infection
+Hives,Skin rash; itching,Dermatology,Mild,Antihistamines,All ages,Allergy
+Shingles,Skin rash; itching,Dermatology,Variable,Antivirals,Adults,Varicella-zoster virus
+Bronchitis,Cough; shortness of breath,Pulmonology,Mild,Antibiotics; rest,All ages,Viral infection
+Allergic asthma,Cough; shortness of breath,Pulmonology,Moderate,Inhalers,Children,Allergens
+Intracranial hypertension,Headache; dizziness,Neurology,Severe,Diuretics; surgery,Adults,High intracranial pressure
+Viral hepatitis,Abdominal pain; nausea,Gastroenterology,Moderate,Antivirals; rest,Adults,Hepatitis virus
+Sinusitis,Headache; dizziness,ENT,Mild,Antibiotics; decongestants,All ages,Bacterial infection
+Bacterial pneumonia,Cough; shortness of breath,Pulmonology,Severe,Antibiotics; oxygen,Elderly,Bacteria
+Insomnia,Sleep disorders; anxiety,Psychiatry,Variable,Cognitive therapy; sleep hygiene,Adults,Stress
+Lupus,Joint pain; inflammation,Rheumatology,Severe,Corticosteroids,Adults,Autoimmunity
+Melanoma,Skin rash; itching,Dermatology,Severe,Surgery; immunotherapy,Adults,Skin tumor
+Chronic bronchitis,Cough; shortness of breath,Pulmonology,Variable,Bronchodilators,Adults,Smoking
+Viral gastroenteritis,Abdominal pain; nausea,Pediatrics,Mild,Oral rehydration,Children,Virus
+Conjunctivitis,Vision problems; eye fatigue,Ophthalmology,Mild,Antiseptic eye drops,All ages,Bacterial infection
+Leukemia,Fatigue; pallor; frequent infections,Hematology,Severe,Chemotherapy,All ages,Cancerous cells
+Psoriatic arthritis,Joint pain; inflammation,Rheumatology,Severe,Immunosuppressants,Adults,Autoimmunity
+Strep throat,Fever; pain; cough,ENT,Moderate,Antibiotics,Children,Bacterial infection
+Keratitis,Vision problems; eye fatigue,Ophthalmology,Moderate,Antivirals,Adults,Viral infection
+Atopic dermatitis,Skin rash; itching,Dermatology,Mild,Moisturizing creams,Children,Allergy
+Hypothyroidism,Fatigue; weight gain; dry skin,Endocrinology,Moderate,Hormone replacement therapy,Adults,Hormonal disorder
+Anemia,Fatigue; shortness of breath; pallor,Hematology,Moderate,Iron supplements,Women,Deficiency
+Lung cancer,Cough; shortness of breath,Oncology,Severe,Chemotherapy; radiotherapy,Smokers,Malignant tumor
+Heart failure,Chest pain; palpitations,Cardiology,Severe,Diuretics,Elderly,Heart disease
+Chickenpox,Skin rash; itching,Pediatrics,Mild,Antivirals,Children,Varicella-zoster virus
+Appendicitis,Abdominal pain; nausea,Digestive surgery,Severe,Surgery,Youth,Inflammation
+Generalized anxiety disorder,Sleep disorders; anxiety,Psychiatry,Moderate,Psychotherapy,Adults,Chronic stress
+Hepatitis B,Fatigue; jaundice; abdominal pain,Gastroenterology,Moderate,Antivirals; vaccination,Adults,Hepatitis virus
+Cholera,Severe diarrhea; dehydration,Infectious diseases,Severe,Rehydration; antibiotics,All ages,Vibrio cholerae bacteria
+Meningitis,Fever; neck stiffness; headache,Neurology,Severe,Antibiotics; hospitalization,Children and youth,Bacterial infection
+Tuberculosis,Persistent cough; fever; weight loss,Pulmonology,Severe,Anti-tuberculosis drugs,Adults,Mycobacterium tuberculosis
+Hepatitis C,Fatigue; nausea; jaundice,Gastroenterology,Moderate,Antivirals,Adults,Virus
+Parkinson’s disease,Tremors; slow movements,Neurology,Severe,Dopaminergic drugs,Elderly,Neuronal degeneration
+Alzheimer’s disease,Memory loss; disorientation,Neurology,Severe,Cognitive therapy; medication,Elderly,Brain degeneration
+COPD,Chronic cough; shortness of breath,Pulmonology,Severe,Bronchodilators,Smokers,Smoking
+Middle ear infection,Ear pain; fever,ENT,Mild,Antibiotics,Children,Bacterial infection
+Urinary tract infection,Pain; burning while urinating,Urology,Moderate,Antibiotics,Women,E. coli bacteria
+Cystitis,Burning; frequent urination,Urology,Mild,Antibiotics,Women,Bacterial infection
+Pyelonephritis,Fever; back pain,Nephrology,Severe,Antibiotics,Women,Kidney infection
+Kidney failure,Fatigue; swelling; reduced urination,Nephrology,Severe,Dialysis,Elderly,Chronic disease
+Kidney stones,Intense pain; blood in urine,Urology,Moderate,Surgery or lithotripsy,Adults,Dehydration
+Hemochromatosis,Fatigue; abdominal pain,Hematology,Moderate,Regular bloodletting,Adults,Iron overload
+Venous thrombosis,Leg pain; swelling,Cardiology,Severe,Anticoagulants,Adults,Blood clot
+Pulmonary embolism,Chest pain; shortness of breath,Cardiology,Severe,Anticoagulants,Adults,Blood clot
+Scoliosis,Back deformity; pain,Orthopedics,Variable,Brace; surgery,Adolescents,Spinal malformation
+Herniated disc,Back pain; numbness,Orthopedics,Moderate,Physiotherapy; surgery,Adults,Physical strain
+Tendinitis,Muscle pain; stiffness,Rheumatology,Mild,Rest; anti-inflammatories,Adults,Muscle overuse
+Social anxiety,Excessive fear; social avoidance,Psychiatry,Moderate,Cognitive-behavioral therapy,Adults,Psychological factors
+Burnout,Extreme fatigue; loss of motivation,Psychiatry,Moderate,Rest; psychotherapy,Adults,Prolonged stress
+OCD,Obsessive thoughts; rituals,Psychiatry,Moderate,Behavioral therapy; medication,Adults,Anxiety disorder
+Schizophrenia,Hallucinations; disorganization,Psychiatry,Severe,Antipsychotics,Young adults,Genetic factors
+Bipolar disorder,Mood swings; agitation,Psychiatry,Moderate,Mood stabilizers,Adults,Brain chemistry imbalance
+Otosclerosis,Hearing loss; dizziness,ENT,Moderate,Surgery; hearing aid,Adults,Bone disorder in the ear
+AIDS,Fever; weight loss; recurrent infections,Infectious diseases,Severe,Antiretrovirals,Adults,HIV virus
+Measles,Fever; rash; cough,Pediatrics,Moderate,Vaccination,Children,Virus
+Rubella,Rash; fever,Pediatrics,Mild,Rest,Children,Virus
+Mumps,Swollen glands; fever,Pediatrics,Moderate,Rest,Children,Virus
+Whooping cough,Persistent cough; fever,Pediatrics,Moderate,Antibiotics,Children,Bordetella pertussis bacteria
+Poliomyelitis,Paralysis; fever,Neurology,Severe,Vaccination,Children,Poliovirus
+Celiac disease,Diarrhea; bloating; fatigue,Gastroenterology,Moderate,Gluten-free diet,All ages,Gluten intolerance
+Corneal ulcer,Eye pain; redness,Ophthalmology,Severe,Antibiotic eye drops,Adults,Infection
+Myopia,Blurred distant vision,Ophthalmology,Mild,Glasses; surgery,Adolescents,Eye deformation
+Secondary cataract,Blurred vision; light sensitivity,Ophthalmology,Moderate,Surgery,Elderly,Post-surgery
+Hypotension,Dizziness; fatigue,Cardiology,Mild,Hydration; salty diet,Adults,Low blood pressure
+Hyperthyroidism,Weight loss; tremors,Endocrinology,Moderate,Antithyroid drugs,Women,Excess thyroid hormones
+Ulcerative colitis,Abdominal pain; bloody diarrhea,Gastroenterology,Severe,Corticosteroids; surgery,Adults,Intestinal inflammation
+Crohn’s disease,Abdominal pain; chronic diarrhea,Gastroenterology,Severe,Immunosuppressants,Adults,Intestinal inflammation
+Aortic aneurysm,Chest pain; low blood pressure,Vascular surgery,Severe,Surgery,Elderly,Arterial dilation
+Scleroderma,Stiffness; skin hardening,Rheumatology,Severe,Immunosuppressants,Adults,Autoimmunity
+Graves’ disease,Tremors; weight loss; nervousness,Endocrinology,Moderate,Antithyroid drugs,Adults,Thyroid overactivity
+Candidiasis,Itching; white discharge,Gynecology,Mild,Antifungals,Women,Candida fungus
+Endometriosis,Menstrual pain; infertility,Gynecology,Moderate,Hormone therapy,Women,Abnormal uterine tissue
+Ovarian cyst,Pelvic pain; irregular periods,Gynecology,Variable,Monitoring; surgery,Women,Hormonal imbalance
+Varicose veins,Heavy legs; swelling,Angiology,Mild,Compression stockings; surgery,Adults,Venous insufficiency
+Seborrheic eczema,Itching; red patches,Dermatology,Mild,Antifungal shampoos,Adults,Excess sebum
+Ophthalmic shingles,Pain; rash around the eye,Ophthalmology,Severe,Antivirals,Adults,Varicella-zoster virus
+Hypercholesterolemia,Fatigue; chest pain,Cardiology,Moderate,Statins; diet,Adults,Excess lipids
+Epilepsy,Seizures; confusion; loss of consciousness,Neurology,Severe,Antiepileptic drugs,All ages,Abnormal brain activity
+Bronchial asthma,Cough; shortness of breath; chest tightness,Pulmonology,Moderate,Inhalers; corticosteroids,Children,Allergens
+Chronic sinusitis,Nasal congestion; headache,ENT,Moderate,Antibiotics; nasal spray,Adults,Bacterial infection
+Pancreatitis,Abdominal pain; nausea; vomiting,Gastroenterology,Severe,Hospitalization; fasting; IV fluids,Adults,Alcohol; gallstones
+Gallstones,Abdominal pain; nausea,Gastroenterology,Moderate,Surgery; medication,Adults,Cholesterol stones
+Hepatocellular carcinoma,Fatigue; jaundice; weight loss,Oncology,Severe,Surgery; chemotherapy,Adults,Chronic hepatitis
+Cervical cancer,Pelvic pain; bleeding,Gynecology,Severe,Surgery; radiotherapy,Women,HPV infection
+Testicular cancer,Lump; pain in testicle,Urology,Severe,Surgery; chemotherapy,Young men,Genetic factors
+Prostate cancer,Urination difficulty; pelvic pain,Urology,Severe,Surgery; hormone therapy,Elderly men,Hormonal imbalance
+Bladder infection,Painful urination; frequency,Urology,Mild,Antibiotics,Women,Bacteria
+Hyponatremia,Fatigue; confusion; nausea,Nephrology,Moderate,Electrolyte correction,Elderly,Low sodium level
+Hyperkalemia,Muscle weakness; irregular heartbeat,Nephrology,Severe,Dialysis; medication,Adults,Kidney failure
+Anorexia nervosa,Weight loss; fatigue,Psychiatry,Severe,Psychotherapy; nutrition therapy,Adolescents,Psychological disorder
+Bulimia,Binge eating; vomiting,Psychiatry,Moderate,Cognitive therapy,Adolescents,Psychological factors
+Fibromyalgia,Muscle pain; fatigue,Rheumatology,Moderate,Painkillers; physiotherapy,Adults,Nerve sensitivity
+Carpal tunnel syndrome,Wrist pain; tingling,Orthopedics,Mild,Splint; surgery,Adults,Nerve compression
+Sciatica,Back pain; leg numbness,Orthopedics,Moderate,Physiotherapy; painkillers,Adults,Nerve compression
+Gastric reflux (GERD),Heartburn; acid regurgitation,Gastroenterology,Mild,Antacids; diet,Adults,Acid reflux
+Hyperglycemia,Fatigue; frequent urination,Endocrinology,Moderate,Insulin; diet,Adults,High blood sugar
+Hypoglycemia,Sweating; confusion; trembling,Endocrinology,Severe,Glucose intake,Diabetics,Low blood sugar
+Vitiligo,Skin depigmentation,Dermatology,Mild,Phototherapy; corticosteroids,All ages,Autoimmunity
+Alopecia areata,Hair loss patches,Dermatology,Mild,Corticosteroid creams,Adults,Autoimmunity
+Herpes simplex,Blisters; pain,Dermatology,Mild,Antivirals,Adults,HSV virus
+Tetanus,Muscle stiffness; spasms,Infectious diseases,Severe,Vaccination; antitoxin,All ages,Clostridium tetani
+Diphtheria,Sore throat; fever,Infectious diseases,Severe,Antitoxin; antibiotics,Children,Corynebacterium diphtheriae
+Typhoid fever,High fever; abdominal pain,Infectious diseases,Severe,Antibiotics,All ages,Salmonella typhi
+Rabies,Fever; agitation; hydrophobia,Infectious diseases,Severe,Vaccine; supportive care,All ages,Rabies virus
+Dengue fever,Fever; joint pain; rash,Infectious diseases,Severe,Rest; hydration,All ages,Mosquito bite
+Malaria,Fever; chills; anemia,Infectious diseases,Severe,Antimalarials,All ages,Plasmodium parasite
+Ebola,Fever; bleeding; weakness,Infectious diseases,Severe,Supportive care,All ages,Ebola virus
+Toxoplasmosis,Fever; muscle pain,Infectious diseases,Moderate,Antiparasitic drugs,Pregnant women,Parasite (Toxoplasma gondii)
+Lyme disease,Rash; fatigue; joint pain,Infectious diseases,Moderate,Antibiotics,All ages,Tick bite
+Mononucleosis,Fatigue; sore throat; fever,Infectious diseases,Mild,Rest; hydration,Teenagers,Epstein-Barr virus
+Laryngitis,Hoarseness; sore throat,ENT,Mild,Rest; hydration,All ages,Viral infection
+Otitis externa,Ear pain; itching,ENT,Mild,Ear drops,All ages,Bacterial infection
+Myasthenia gravis,Muscle weakness; fatigue,Neurology,Severe,Immunosuppressants,Adults,Autoimmunity
+Guillain–Barré syndrome,Paralysis; weakness,Neurology,Severe,Immunoglobulin therapy,All ages,Post-infection autoimmunity
+Epiglottitis,Difficulty breathing; fever,ENT,Severe,Antibiotics; hospitalization,Children,Bacterial infection
+Pneumothorax,Chest pain; difficulty breathing,Pulmonology,Severe,Drainage; surgery,Adults,Lung injury
+Emphysema,Cough; shortness of breath,Pulmonology,Severe,Oxygen therapy,Smokers,Smoking
+Sleep apnea,Snoring; fatigue,Pulmonology,Moderate,CPAP machine,Adults,Airway obstruction
+Stroke,Paralysis; speech disorder,Neurology,Severe,Thrombolysis; rehabilitation,Elderly,Blood clot
+Aneurysm rupture,Severe headache; collapse,Vascular surgery,Severe,Emergency surgery,Elderly,Artery rupture
+Thalassemia,Fatigue; pallor,Hematology,Moderate,Blood transfusions,Children,Genetic disorder
+Hemophilia,Bleeding; bruises,Hematology,Severe,Factor replacement,Males,Genetic mutation
+Cataract surgery complications,Blurred vision; eye pain,Ophthalmology,Moderate,Surgery; antibiotics,Elderly,Post-surgical inflammation
+Retinopathy,Vision loss; blurry vision,Ophthalmology,Severe,Laser therapy; medication,Diabetics,High blood sugar
+Corneal dystrophy,Blurred vision; discomfort,Ophthalmology,Moderate,Corneal transplant,Adults,Genetic disorder
+Macular degeneration,Vision loss; distortion,Ophthalmology,Severe,Injections; supplements,Elderly,Retinal damage
+Hypocalcemia,Muscle cramps; fatigue,Endocrinology,Moderate,Calcium supplements,All ages,Low calcium level
+Hypercalcemia,Nausea; confusion,Endocrinology,Moderate,IV fluids; diuretics,Adults,High calcium level
+Pituitary tumor,Headache; hormonal changes,Endocrinology,Severe,Surgery; radiotherapy,Adults,Pituitary growth
+Addison’s disease,Fatigue; low blood pressure,Endocrinology,Severe,Cortisol replacement,Adults,Adrenal insufficiency
+Cushing’s syndrome,Weight gain; mood swings,Endocrinology,Severe,Surgery; medication,Adults,Cortisol excess
+Polycystic ovary syndrome (PCOS),Irregular periods; acne,Gynecology,Moderate,Hormone therapy; diet,Women,Hormonal imbalance
+Menopause syndrome,Hot flashes; mood changes,Gynecology,Mild,Hormone therapy,Women,Hormonal change
+Premenstrual syndrome (PMS),Irritability; cramps,Gynecology,Mild,Painkillers; lifestyle changes,Women,Hormonal fluctuation
+Infertility,Failure to conceive,Gynecology,Moderate,Assisted reproduction,Adults,Hormonal or structural causes
+Pelvic inflammatory disease (PID),Pelvic pain; fever,Gynecology,Moderate,Antibiotics,Women,Bacterial infection
+Cystic fibrosis,Cough; mucus buildup,Pulmonology,Severe,Respiratory therapy; medication,Children,Genetic mutation
+Asbestosis,Cough; shortness of breath,Pulmonology,Severe,Oxygen therapy,Adults,Asbestos exposure
+Silicosis,Cough; fatigue,Pulmonology,Severe,Supportive care,Workers,Silica dust
+SARS,Fever; shortness of breath,Infectious diseases,Severe,Antivirals; oxygen,All ages,SARS coronavirus
+H1N1 influenza,Fever; body pain; cough,Infectious diseases,Moderate,Antivirals; rest,All ages,Influenza virus
+MRSA infection,Skin boils; fever,Infectious diseases,Severe,Strong antibiotics,Hospital patients,Staphylococcus aureus
+Leprosy,Numbness; skin patches,Infectious diseases,Severe,Antibiotics (multi-drug),Adults,Mycobacterium leprae
+Plague,Fever; swollen lymph nodes,Infectious diseases,Severe,Antibiotics,All ages,Yersinia pestis
+Legionnaires’ disease,Fever; cough; diarrhea,Infectious diseases,Severe,Antibiotics,Elderly,Legionella bacteria
+Leptospirosis,Fever; muscle pain,Infectious diseases,Severe,Antibiotics,All ages,Water contamination
+Yellow fever,Fever; jaundice,Infectious diseases,Severe,Vaccination; hydration,All ages,Mosquito bite
+Zika virus,Fever; rash; joint pain,Infectious diseases,Moderate,Rest; hydration,All ages,Mosquito bite
+Chikungunya,Fever; joint pain,Infectious diseases,Moderate,Rest; fluids,All ages,Mosquito bite
+Toxocariasis,Fever; vision problems,Infectious diseases,Moderate,Antiparasitics,Children,Roundworm infection
+Trichinosis,Muscle pain; fever,Infectious diseases,Moderate,Antiparasitics,Adults,Contaminated meat
+Ascariasis,Abdominal pain; cough,Infectious diseases,Mild,Antiparasitic drugs,Children,Roundworm infection
+Giardiasis,Diarrhea; bloating,Gastroenterology,Mild,Antiparasitic drugs,All ages,Protozoan infection
+Peptic ulcer,Abdominal pain; nausea,Gastroenterology,Moderate,Proton pump inhibitors,Adults,H. pylori infection
+Irritable bowel syndrome (IBS),Abdominal pain; bloating,Gastroenterology,Mild,Diet management,Adults,Stress; food intolerance
+Fatty liver disease,Fatigue; abdominal pain,Hepatology,Moderate,Diet; exercise,Adults,Alcohol; obesity
+Cirrhosis,Jaundice; fatigue,Hepatology,Severe,Liver transplant,Adults,Chronic liver damage
+Hemorrhoids,Rectal pain; bleeding,Proctology,Mild,Creams; surgery,Adults,Constipation
+Anal fissure,Pain during defecation,Proctology,Mild,Creams; diet,Adults,Constipation
+Celiac crisis,Diarrhea; dehydration,Gastroenterology,Severe,Gluten-free diet,All ages,Gluten intolerance
+Pancreatic cancer,Abdominal pain; jaundice,Oncology,Severe,Surgery; chemotherapy,Adults,Malignant tumor
+Bladder cancer,Blood in urine; pain,Oncology,Severe,Surgery; chemotherapy,Adults,Smoking
+Lymphoma,Fatigue; swollen lymph nodes,Oncology,Severe,Chemotherapy; radiotherapy,All ages,Lymphatic cancer
+Sarcoma,Swelling; pain,Oncology,Severe,Surgery; chemotherapy,All ages,Malignant tumor
+Melanocytic nevus,Skin mole,Dermatology,Mild,Monitoring,All ages,Benign lesion
+Vitreous detachment,Flashes of light; floaters,Ophthalmology,Mild,Observation,Elderly,Eye aging
+Plantar fasciitis,Heel pain; stiffness,Orthopedics,Mild,Rest; physiotherapy,Adults,Overuse
+Osteoporosis,Bone pain; fractures,Rheumatology,Severe,Calcium; bisphosphonates,Elderly,Bone demineralization
+Gouty nephropathy,Fatigue; kidney pain,Nephrology,Severe,Uric acid control,Adults,Uric acid accumulation
+Chronic fatigue syndrome,Fatigue; muscle pain,Psychiatry/Internal medicine,Moderate,Therapy; rest,Adults,Unknown (multifactorial)
+Panic disorder,Palpitations; fear,Psychiatry,Moderate,Psychotherapy; medication,Adults,Anxiety disorder
+Dyslexia,Reading difficulty,Neurology,Mild,Special education,Children,Neurodevelopmental disorder
+Autism spectrum disorder,Communication difficulty; repetitive behavior,Psychiatry,Variable,Behavioral therapy,Children,Neurodevelopmental factors
+ADHD,Inattention; hyperactivity,Psychiatry,Moderate,Behavioral therapy; medication,Children,Neurochemical imbalance
+Torticollis,Neck stiffness; head tilt,Orthopedics,Mild,Physiotherapy,Infants,Muscle contraction
+Spina bifida,Paralysis; spinal deformity,Neurology,Severe,Surgery,Newborns,Neural tube defect
+Down syndrome,Intellectual disability; facial features,Genetics,Variable,Supportive therapy,Newborns,Chromosomal abnormality
+Turner syndrome,Short stature; infertility,Endocrinology,Moderate,Hormone therapy,Girls,Chromosomal abnormality
+Marfan syndrome,Tall stature; heart problems,Genetics,Severe,Monitoring; surgery,Young adults,Connective tissue defect
+Ehlers-Danlos syndrome,Hyperelastic skin; joint laxity,Rheumatology,Moderate,Physiotherapy,All ages,Collagen defect
+Dengue hemorrhagic fever,Bleeding; high fever; shock,Infectious diseases,Severe,IV fluids; monitoring,All ages,Dengue virus
+Filariasis,Swelling; fever; skin thickening,Infectious diseases,Moderate,Antiparasitic drugs,Adults,Mosquito-borne worms
+Schistosomiasis,Abdominal pain; blood in urine,Infectious diseases,Moderate,Praziquantel,All ages,Parasitic worms
+Onchocerciasis,Itching; vision loss,Infectious diseases,Severe,Ivermectin,Adults,Blackfly bite
+Leishmaniasis,Fever; weight loss; ulcers,Infectious diseases,Severe,Antiparasitics,Adults,Sandfly bite
+Trypanosomiasis (Sleeping sickness),Fatigue; confusion; fever,Infectious diseases,Severe,Antiparasitics,All ages,Tsetse fly parasite
+Chagas disease,Swelling; fatigue; heart issues,Infectious diseases,Severe,Antiparasitic drugs,Adults,Trypanosoma cruzi
+Anthrax,Fever; skin ulcers,Infectious diseases,Severe,Antibiotics; vaccine,Adults,Bacillus anthracis
+Tetanus neonatorum,Muscle spasms; rigidity,Pediatrics,Severe,Antitoxin; supportive care,Newborns,Clostridium tetani
+Smallpox,Fever; pustular rash,Infectious diseases,Severe,Vaccination (eradicated),All ages,Variola virus
+Marburg virus,Fever; bleeding; weakness,Infectious diseases,Severe,Supportive care,All ages,Filovirus
+Hantavirus,Fever; respiratory distress,Infectious diseases,Severe,Supportive care,Adults,Rodent exposure
+Lassa fever,Fever; sore throat; bleeding,Infectious diseases,Severe,Ribavirin,Adults,Virus from rodents
+Norovirus infection,Vomiting; diarrhea,Gastroenterology,Mild,Hydration,All ages,Viral infection
+Rotavirus,Diarrhea; dehydration,Pediatrics,Moderate,Rehydration; vaccine,Children,Virus
+Salmonellosis,Fever; diarrhea,Gastroenterology,Mild,Antibiotics,All ages,Bacteria in food
+E. coli infection,Diarrhea; abdominal pain,Gastroenterology,Moderate,Fluids; antibiotics,All ages,Contaminated food
+Campylobacteriosis,Diarrhea; fever,Gastroenterology,Moderate,Antibiotics,All ages,Contaminated food
+Botulism,Paralysis; difficulty breathing,Neurology,Severe,Antitoxin,All ages,Clostridium botulinum toxin
+Toxocariasis,Eye inflammation; fever,Infectious diseases,Moderate,Albendazole,Children,Roundworm infection
+Amoebiasis,Diarrhea; cramps,Gastroenterology,Moderate,Metronidazole,All ages,Entamoeba histolytica
+Trichomoniasis,Vaginal discharge; itching,Gynecology,Mild,Metronidazole,Adults,Parasite infection
+Bacterial vaginosis,Discharge; odor,Gynecology,Mild,Antibiotics,Women,Bacterial imbalance
+Syphilis,Sores; rash,Infectious diseases,Severe,Penicillin,Adults,Treponema pallidum
+Gonorrhea,Discharge; pain on urination,Gynecology/Urology,Moderate,Antibiotics,Adults,Neisseria gonorrhoeae
+Chlamydia,Pelvic pain; discharge,Gynecology/Urology,Mild,Antibiotics,Adults,Bacterial infection
+Genital herpes,Blisters; pain,Gynecology,Moderate,Antivirals,Adults,HSV virus
+HIV infection,Fever; weight loss,Infectious diseases,Severe,Antiretrovirals,Adults,Human immunodeficiency virus
+HPV infection,Warts; cervical lesions,Gynecology,Mild,Vaccine; cryotherapy,Adults,Human papillomavirus
+Erysipelas,Red skin; fever,Dermatology,Moderate,Antibiotics,Adults,Streptococcus bacteria
+Cellulitis,Swelling; redness; fever,Dermatology,Moderate,Antibiotics,Adults,Bacterial infection
+Impetigo,Blisters; crusted sores,Dermatology,Mild,Topical antibiotics,Children,Staphylococcus or Streptococcus
+Scabies,Intense itching; rash,Dermatology,Mild,Permethrin cream,All ages,Mite infestation
+Pediculosis (Lice),Itching; scalp irritation,Dermatology,Mild,Anti-lice shampoo,Children,Parasite infestation
+Ringworm (Tinea),Circular rash; itching,Dermatology,Mild,Antifungal creams,All ages,Fungal infection
+Athlete’s foot,Itching; cracked skin,Dermatology,Mild,Antifungal creams,Adults,Fungal infection
+Nail fungus (Onychomycosis),Thick nails; discoloration,Dermatology,Mild,Antifungal tablets,Adults,Fungal infection
+Rosacea,Red face; visible veins,Dermatology,Mild,Topical antibiotics,Adults,Inflammation
+Melasma,Dark spots on face,Dermatology,Mild,Skin lightening creams,Women,Hormonal imbalance
+Vitiligo,White skin patches,Dermatology,Mild,Phototherapy,All ages,Autoimmune reaction
+Psoriatic nail disease,Nail pitting; thickening,Dermatology,Moderate,Topical treatments,Adults,Autoimmunity
+Seborrheic keratosis,Dark skin growth,Dermatology,Mild,Cryotherapy,Elderly,Aging
+Heat stroke,High temperature; confusion,Emergency medicine,Severe,Cooling; IV fluids,All ages,Prolonged heat exposure
+Hypothermia,Shivering; confusion,Emergency medicine,Severe,Rewarming; fluids,Elderly,Cold exposure
+Dehydration,Dry mouth; fatigue,General medicine,Mild,Oral or IV fluids,All ages,Lack of water
+Anaphylaxis,Swelling; breathing difficulty,Emergency medicine,Severe,Epinephrine injection,All ages,Allergy
+Shock,Low blood pressure; confusion,Emergency medicine,Severe,IV fluids; medication,All ages,Trauma or infection
+Carbon monoxide poisoning,Headache; confusion,Emergency medicine,Severe,Oxygen therapy,All ages,Gas inhalation
+Burns (2nd degree),Pain; blisters,Emergency medicine,Moderate,Cleaning; dressing,All ages,Heat or chemicals
+Frostbite,Skin numbness; discoloration,Emergency medicine,Moderate,Rewarming,All ages,Cold exposure
+Snake bite,Pain; swelling; paralysis,Toxicology,Severe,Antivenom,All ages,Venom
+Scorpion sting,Pain; sweating; agitation,Toxicology,Moderate,Antivenom,All ages,Venom
+Bee allergy,Swelling; rash,Allergology,Mild,Antihistamines,All ages,Bee venom
+Hay fever (Allergic rhinitis),Sneezing; nasal congestion,Allergology,Mild,Antihistamines,All ages,Pollen allergy
+Food allergy,Hives; swelling,Allergology,Variable,Avoidance; epinephrine,All ages,Food proteins
+Drug allergy,Rash; anaphylaxis,Allergology,Variable,Drug withdrawal; steroids,All ages,Drug hypersensitivity
+Lactose intolerance,Bloating; diarrhea,Gastroenterology,Mild,Lactase supplements,Adults,Enzyme deficiency
+Fructose intolerance,Nausea; fatigue,Gastroenterology,Moderate,Diet control,Children,Genetic disorder
+Phenylketonuria,Mental delay; seizures,Pediatrics,Severe,Diet restriction,Newborns,Genetic enzyme defect
+Cystinuria,Kidney stones; pain,Nephrology,Moderate,Hydration; medication,Young adults,Genetic disorder
+Wilson’s disease,Tremors; jaundice,Hepatology,Severe,Chelating agents,Young adults,Copper accumulation
+G6PD deficiency,Fatigue; jaundice,Hematology,Moderate,Avoid triggers,Males,Genetic enzyme deficiency
+Hemoglobinopathy,Fatigue; anemia,Hematology,Moderate,Transfusions,Children,Genetic mutation
+Sickle cell anemia,Pain; fatigue; infections,Hematology,Severe,Blood transfusion,Children,Genetic mutation
+Endocarditis,Fever; fatigue; heart murmur,Cardiology,Severe,Antibiotics; surgery,Adults,Bacterial infection
+Pericarditis,Chest pain; fever,Cardiology,Moderate,Anti-inflammatories,Adults,Viral or autoimmune
+Myocarditis,Fatigue; palpitations,Cardiology,Severe,Rest; medication,Young adults,Viral infection
+Aortic aneurysm,Abdominal pain; hypotension,Vascular surgery,Severe,Surgery,Elderly,Hypertension; smoking
+Pulmonary embolism,Shortness of breath; chest pain,Pulmonology,Severe,Anticoagulants,Adults,Blood clot
+Pulmonary hypertension,Fatigue; dizziness,Pulmonology,Severe,Vasodilators,Adults,Heart disease
+COPD,Cough; breathlessness,Pulmonology,Severe,Inhalers; oxygen therapy,Smokers,Smoking
+Pulmonary fibrosis,Dry cough; fatigue,Pulmonology,Severe,Corticosteroids; oxygen,Adults,Idiopathic
+Sarcoidosis,Fatigue; rash; cough,Internal medicine,Moderate,Corticosteroids,Adults,Autoimmune
+Autoimmune hepatitis,Fatigue; jaundice,Hepatology,Severe,Immunosuppressants,Adults,Autoimmune disorder
+Alcoholic cirrhosis,Fatigue; swelling; jaundice,Hepatology,Severe,Stop alcohol; medications,Adults,Alcohol abuse
+Acute pancreatitis,Abdominal pain; vomiting,Gastroenterology,Severe,IV fluids; fasting,Adults,Alcohol or gallstones
+Chronic pancreatitis,Abdominal pain; weight loss,Gastroenterology,Severe,Enzyme therapy; diet,Adults,Alcohol abuse
+Ulcerative colitis,Diarrhea; rectal bleeding,Gastroenterology,Moderate,Anti-inflammatory drugs,Young adults,Autoimmune
+Crohn’s disease,Abdominal pain; fatigue,Gastroenterology,Moderate,Immunosuppressants,Young adults,Autoimmune
+Irritable bowel syndrome,Cramping; bloating,Gastroenterology,Mild,Diet management,Adults,Stress; food intolerance
+Hemorrhoids,Pain; bleeding,Proctology,Mild,Creams; surgery,Adults,Constipation
+Hiatal hernia,Reflux; heartburn,Gastroenterology,Moderate,Antacids; surgery,Adults,Obesity; aging
+Gastric ulcer,Burning pain; nausea,Gastroenterology,Moderate,Proton pump inhibitors,Adults,H. pylori infection
+Gastritis,Nausea; indigestion,Gastroenterology,Mild,Antacids; rest,All ages,Infection or stress
+Osteoarthritis,Joint pain; stiffness,Rheumatology,Moderate,Painkillers; physiotherapy,>40,Aging
+Rheumatoid arthritis,Swollen joints; fatigue,Rheumatology,Severe,Immunosuppressants,Adults,Autoimmune
+Gout,Toe pain; swelling,Rheumatology,Moderate,Allopurinol; diet,Adults,High uric acid
+Lupus,Fatigue; rash,Internal medicine,Severe,Corticosteroids,Young women,Autoimmune
+Scleroderma,Skin tightening; stiffness,Rheumatology,Severe,Immunosuppressants,Adults,Autoimmune
+Myasthenia gravis,Muscle weakness; fatigue,Neurology,Severe,Anticholinesterase drugs,Adults,Autoimmune
+ALS (Lou Gehrig’s disease),Muscle weakness; paralysis,Neurology,Severe,Supportive care,Adults,Neurodegenerative
+Alzheimer’s disease,Memory loss; confusion,Neurology,Severe,Cognitive drugs,Elderly,Brain degeneration
+Parkinson’s disease,Tremor; rigidity,Neurology,Moderate,Levodopa; therapy,>60,Dopamine deficiency
+Epilepsy,Seizures; confusion,Neurology,Variable,Antiepileptic drugs,All ages,Abnormal brain activity
+Multiple sclerosis,Fatigue; vision loss,Neurology,Severe,Immunotherapy,Adults,Autoimmune
+Viral meningitis,Fever; stiff neck,Neurology,Severe,Antivirals,Children,Virus
+Encephalitis,Seizures; confusion,Neurology,Severe,Antivirals,All ages,Viral infection
+Bipolar disorder,Mood swings; irritability,Psychiatry,Moderate,Lithium; therapy,Adults,Chemical imbalance
+Major depression,Sadness; fatigue,Psychiatry,Moderate,Antidepressants,Adults,Neurochemical imbalance
+Schizophrenia,Hallucinations; disorganization,Psychiatry,Severe,Antipsychotics,Young adults,Genetic and chemical
+Generalized anxiety disorder,Anxiety; restlessness,Psychiatry,Mild,Therapy; medication,Adults,Chronic stress
+OCD,Obsessions; repetitive acts,Psychiatry,Moderate,Cognitive behavioral therapy,Young adults,Serotonin imbalance
+Autism spectrum disorder,Social difficulty; repetition,Psychiatry,Variable,Behavioral therapy,Children,Neurodevelopmental
+Anorexia nervosa,Weight loss; fear of eating,Psychiatry,Severe,Psychotherapy; nutrition,Adolescents,Psychological
